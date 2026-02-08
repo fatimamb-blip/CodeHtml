@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tedris Sahələri</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            display: flex;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .left-section {
+            flex: 1;
+        }
+
+        .title {
+            font-size: 42px;
+            font-weight: normal;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .title .bold {
+            font-weight: bold;
+        }
+
+        .divider-line {
+            width: 100%;
+            height: 2px;
+            background: #36b7eb;
+background: linear-gradient(90deg, rgba(54, 183, 235, 1) 0%, rgba(40, 161, 90, 1) 50%, rgba(235, 153, 66, 1) 100%);
+            margin-bottom: 20px;
+        }
+
+        .lorem-text {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .right-section {
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .category-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .category-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 15px;
+            background-color: #4CAF50;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+        }
+
+        .category-box:nth-child(2) .icon {
+            background-color: #2196F3;
+        }
+
+        .category-box:nth-child(3) .icon {
+            background-color: #FF9800;
+        }
+
+        .category-box:nth-child(4) .icon {
+            background-color: #E91E63;
+        }
+
+        .category-text {
+            font-size: 16px;
+            color: #333;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="title">
+                <span class="bold">Tədris</span><br>Sahələri
+            </div>
+            <div class="divider-line"></div>
+            <div class="lorem-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </div>
+        </div>
+
+        <div class="right-section">
+            <div class="category-box">
+                <div class="icon"><i class="fa-solid fa-bullhorn"></i></div>
+                <div class="category-text">Marketing</div>
+            </div>
+            <div class="category-box">
+                <div class="icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                <div class="category-text">Dizayn</div>
+            </div>
+            <div class="category-box">
+                <div class="icon"><i class="fa-solid fa-code"></i></div>
+                <div class="category-text">Proqramlaşdırma</div>
+            </div>
+            <div class="category-box">
+                <div class="icon"><i class="fa-solid fa-server"></i></div>
+                <div class="category-text">Şəbəkə</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
